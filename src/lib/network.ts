@@ -8,7 +8,7 @@
 export const SISTER_COMPETITION: Record<string, { href: string; html: string }> = {
   'la-liga': {
     href: 'https://kuzelnemiesta.sk/listky-na-fc-barcelona-kompletny-sprievodca-ako-sa-dostat-na-zapas-a-nenaletiet-podvodnikom/',
-    html: 'Chceš El Clásico alebo iný zápas Barcelony zažiť priamo na štadióne? Ako kúpiť lístky a nenaletieť predajcom, rozoberá <a href="https://kuzelnemiesta.sk/listky-na-fc-barcelona-kompletny-sprievodca-ako-sa-dostat-na-zapas-a-nenaletiet-podvodnikom/">sprievodca lístkami na FC Barcelona</a> na Kúzelných miestach.',
+    html: 'Chceš El Clásico alebo iný zápas Barcelony zažiť priamo na štadióne? Ako kúpiť lístky a nenaletieť predajcom, rozoberá <a href="https://kuzelnemiesta.sk/listky-na-fc-barcelona-kompletny-sprievodca-ako-sa-dostat-na-zapas-a-nenaletiet-podvodnikom/" rel="nofollow">sprievodca lístkami na FC Barcelona</a> na Kúzelných miestach.',
   },
   'tipsport-extraliga': {
     href: 'https://sportstreamy.cz/hokej-online/tipsport-extraliga/',
@@ -21,4 +21,4 @@ export const SISTER_COMPETITION: Record<string, { href: string; html: string }> 
 };
 
 /** /tipsport-bonus/ → spiny.sk review of the Tipsport casino (free spins: a different topic than our sports bonus). */
-export const SISTER_CASINO_HTML = 'Tipsport má aj online kasíno s vlastnými free spinmi a bonusmi. Aktuálnu ponuku a jej podmienky rozoberá <a href="https://spiny.sk/casino/tipsport/">recenzia Tipsport kasína na Spiny.sk</a>.';
+export const SISTER_CASINO_HTML = 'Tipsport má aj online kasíno s vlastnými free spinmi a bonusmi. Aktuálnu ponuku a jej podmienky rozoberá <a href="https://spiny.sk/casino/tipsport/" rel="nofollow">recenzia Tipsport kasína na Spiny.sk</a>.';
