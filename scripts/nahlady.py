@@ -111,9 +111,9 @@ def facts_for(m, comp_path):
 
 
 RESEARCH_PROMPT = """Nájdi na webe aktuálne fakty k zápasu {home} – {away} ({league}, {kickoff}).
-Hľadaj len: postavenie oboch tímov v tabuľke súťaže, výsledky ich posledných zápasov (aj v domácej lige), dôležité absencie (zranenia, tresty) a vzájomné zápasy.
+Hľadaj len: aktuálne poradie (umiestnenie) oboch tímov v súťaži, výsledky ich posledných zápasov (aj v domácej lige), dôležité absencie (zranenia, tresty) a vzájomné zápasy.
 Zdroje: oficiálne weby súťaží a klubov (nikeliga.sk, hockeyslovakia.sk, uefa.com, nhl.com, weby klubov), sportnet.sme.sk, sport.aktuality.sk, teraz.sk, flashscore.sk, livesport.cz, ESPN. Nie tipovacie a stávkové weby.
-Pravidlá: každý fakt jedna slovenská veta s konkrétnym údajom, k nej plná URL zdroja a doslovná citácia zo zdroja (pôvodný jazyk), ktorá fakt dokladá. Len fakty k sezóne 2026/27 a k týmto tímom. Max 8 faktov. Keď nič spoľahlivé nenájdeš, vráť prázdny zoznam. Nič o TV vysielaní ani o kurzoch."""
+Pravidlá: každý fakt jedna slovenská veta s konkrétnym údajom, k nej plná URL zdroja a doslovná citácia zo zdroja (pôvodný jazyk), ktorá fakt dokladá. Len fakty k sezóne 2026/27 a k týmto tímom. Max 8 faktov. Keď nič spoľahlivé nenájdeš, vráť prázdny zoznam. Nič o TV vysielaní ani o kurzoch. Poradie píš opisne (napr. „je na X. mieste v súťaži“) – slovo „tabuľka“ ani jeho tvary (tabuľke, tabuľky…) v texte faktu nepoužívaj, náš web tabuľky nezobrazuje."""
 
 CHECK_PROMPT = """Over fakty k zápasu {home} – {away} ({league}, {kickoff}). Pri každom fakte otvor jeho zdroj a porovnaj s citáciou.
 - Zdroj fakt potvrdzuje → ponechaj bez zmeny.
