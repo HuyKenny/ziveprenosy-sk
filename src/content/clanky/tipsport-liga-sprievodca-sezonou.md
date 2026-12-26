@@ -2,7 +2,7 @@
 title: "Tipsport liga 2026/27: kluby, systém play-off a kde pozerať extraligu"
 description: "Sprievodca slovenskou hokejovou extraligou 2026/27: 12 klubov, 54 kôl základnej časti, kto ide rovno do štvrťfinále, kto hrá predkolo a baráž a kde nájdeš program."
 date: 2026-11-24
-related: [slovaci-v-nhl-kedy-a-kde-pozerat, nike-liga-sprievodca-sezonou]
+related: [ms-v-hokeji-do-20-rokov-2027, slovaci-v-nhl-kedy-a-kde-pozerat, nike-liga-sprievodca-sezonou]
 faq:
   - q: "Koľko tímov hrá Tipsport ligu 2026/27?"
     a: "Dvanásť. Súťaž nemá v tejto sezóne nováčika ani zostupujúceho, hrajú rovnaké kluby ako v minulom ročníku."
@@ -48,7 +48,7 @@ Po základnej časti sa tabuľka rozdelí:
 - **7. – 10. miesto** – predkolo, z ktorého postúpia dvaja víťazi do štvrťfinále,
 - **11. a 12. miesto** – baráž o udržanie proti najlepším tímom druhej najvyššej súťaže ([1. hokejová liga](/hokej/1-liga/)).
 
-Play-off sa hrá na štyri víťazné zápasy a majster má byť známy **najneskôr 29. apríla 2027**. Potom sa pozornosť presúva na reprezentáciu a majstrovstvá sveta.
+Play-off sa hrá na štyri víťazné zápasy a majster má byť známy **najneskôr 29. apríla 2027**. Potom sa pozornosť presúva na reprezentáciu a [MS v hokeji 2027 v Nemecku](/clanky/ms-v-hokeji-2027/).
 
 ## Kde pozerať zápasy Tipsport ligy
 

@@ -2,7 +2,7 @@
 title: "Slováci v NHL 2026/27: kto hrá, o koľkej a kde pozerať zápasy"
 description: "Ktorí Slováci hrajú v sezóne 2026/27 v NHL, o koľkej sa ich zápasy začínajú v našom čase, ako funguje základná časť a kde nájdeš program a výsledky."
 date: 2026-11-24
-related: [tipsport-liga-sprievodca-sezonou, liga-majstrov-format-a-kde-pozerat]
+related: [ms-v-hokeji-2027, tipsport-liga-sprievodca-sezonou, liga-majstrov-format-a-kde-pozerat]
 faq:
   - q: "O koľkej sa hrajú zápasy NHL v slovenskom čase?"
     a: "Večerné zápasy na východnom pobreží (Montreal, Tampa, Washington) sa začínajú o 19:00 alebo 19:30 miestneho času, u nás teda o 1:00 alebo 1:30 v noci. Zápasy v Calgary sa začínajú okolo 3:00, víkendové popoludňajšie zápasy už o 19:00 alebo 21:00 nášho času."
@@ -52,4 +52,4 @@ V základnej časti sa pri remíze po 60 minútach hrá päťminútové predĺž
 
 Na [stránke NHL](/hokej/nhl/) vidíš pri každom zápase, či k nemu je video prenos (tlačidlo **Pozerať**), alebo len živé štatistiky a priebežné skóre. Prenosy sú dostupné po registrácii a prihlásení u prevádzkovateľa, postup je v návode [ako pozerať prenosy zadarmo](/tipsport-tv/).
 
-Kto nechce bdieť do rána, nájde ráno všetko v [prehľade výsledkov NHL](/hokej/nhl/vysledky/) – skóre aj priebeh po tretinách. Ak ťa zaujíma aj domáci hokej, tu je [sprievodca Tipsport ligou](/clanky/tipsport-liga-sprievodca-sezonou/) s klubmi a systémom play-off.
+Kto nechce bdieť do rána, nájde ráno všetko v [prehľade výsledkov NHL](/hokej/nhl/vysledky/) – skóre aj priebeh po tretinách. Ak ťa zaujíma aj domáci hokej, tu je [sprievodca Tipsport ligou](/clanky/tipsport-liga-sprievodca-sezonou/) s klubmi a systémom play-off. Budúce mená NHL ukážu cez sviatky [MS v hokeji do 20 rokov](/clanky/ms-v-hokeji-do-20-rokov-2027/).
