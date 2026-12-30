@@ -52,4 +52,4 @@ V základnej časti sa pri remíze po 60 minútach hrá päťminútové predĺž
 
 Na [stránke NHL](/hokej/nhl/) vidíš pri každom zápase, či k nemu je video prenos (tlačidlo **Pozerať**), alebo len živé štatistiky a priebežné skóre. Prenosy sú dostupné po registrácii a prihlásení u prevádzkovateľa, postup je v návode [ako pozerať prenosy zadarmo](/tipsport-tv/).
 
-Kto nechce bdieť do rána, nájde ráno všetko v [prehľade výsledkov NHL](/hokej/nhl/vysledky/) – skóre aj priebeh po tretinách. Ak ťa zaujíma aj domáci hokej, tu je [sprievodca Tipsport ligou](/clanky/tipsport-liga-sprievodca-sezonou/) s klubmi a systémom play-off. Budúce mená NHL ukážu cez sviatky [MS v hokeji do 20 rokov](/clanky/ms-v-hokeji-do-20-rokov-2027/).
+Kto nechce bdieť do rána, nájde ráno všetko v [prehľade výsledkov NHL](/hokej/nhl/vysledky/) – skóre aj priebeh po tretinách. Ak ťa zaujíma aj domáci hokej, tu je [sprievodca Tipsport ligou](/clanky/tipsport-liga-sprievodca-sezonou/) s klubmi a systémom play-off. Budúce mená NHL ukážu cez sviatky [MS v hokeji do 20 rokov](/clanky/ms-v-hokeji-do-20-rokov-2027/). A ak ponocuješ rád, vo februári príde [Super Bowl 2027](/clanky/super-bowl-2027/).

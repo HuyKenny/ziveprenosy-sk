@@ -50,4 +50,4 @@ Za každé preteky dostane prvých 30 pretekárok body (víťazka 100). Kto má 
 
 Svetový pohár v alpskom lyžovaní na Slovensku tradične vysiela verejnoprávna televízia, preteky na Jasnej sú vrcholom vysielania. Časy pretekov a výsledky nájdeš v sekcii [zjazdové lyžovanie](/lyzovanie/) – prvé kolá slalomov sa zvyčajne začínajú doobeda, druhé kolá popoludní.
 
-Ak ťa zaujímajú aj ďalšie zimné športy, pozri [program Svetového pohára v biatlone](/clanky/biatlon-svetovy-pohar-program/).
+Ak ťa zaujímajú aj ďalšie zimné športy, pozri [program Svetového pohára v biatlone](/clanky/biatlon-svetovy-pohar-program/). V januári sa k nim pridá tenis, [Australian Open 2027](/clanky/australian-open-2027/) sa začína 17. januára.
